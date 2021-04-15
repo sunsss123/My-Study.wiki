@@ -16,3 +16,7 @@ Welcome to the My-Study wiki!
   * 용어 2-1
 # 문서링크
 [test](http://github.com/sunsss123/My-Study)
+
+[미생성 문서1](http://github.com/sunsss123/My-Study/wiki/미생성)
+
+[[미생성 문서2]]
